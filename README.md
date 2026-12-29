@@ -14,6 +14,14 @@ curl -s https://dotfiles.samandmoore.com/boot.sh | bash
 
 From there, use `./script/setup.sh` to apply updates.
 
+## Agent skills
+
+Install a skill on demand into `~/.agents/skills/`:
+
+```bash
+gh skill install samandmoore/dotfiles create-pr --agent universal --scope user
+```
+
 ## Local customizations supported
 
 - `~/.bash_profile.local`
